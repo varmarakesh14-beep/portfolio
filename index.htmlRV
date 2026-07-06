@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rakesh Varma Thotakuri</title>
+</head>
+<body>
+<h1>Rakesh Varma Thotakuri</h1>
+<h2>Manufacturing Engineer | Engineering Management Student</h2>
+<img src="profile.jpg" width="250">
+<h3>About Me</h3> 
+<p>
+I am a Manufacturing Engineer with experience in facilities, administration, project coordination, and process improvement.Currently pursuing a Master's in Engineering Management.
+</p>
+<h3>Skills</h3>
+<ul>
+<li>Project Management</li>
+<li>Process Improvement</li>
+<li>ISO 13485</li>
+<li>Facilities Management</li>
+<li>SAP</li>
+</ul>
+<h3>Experience</h3>
+<p>Administrative Specialist - Renesas Electronics India Pvt Ltd</p>
+<h3>Education</h3>
+<p>Master's in Engineering Management - Cumberland University</p>
+</body>
+</html>
